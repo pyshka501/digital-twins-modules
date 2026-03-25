@@ -1,0 +1,25 @@
+# Core
+python-pptx>=0.6.23
+lxml>=5.0.0
+
+# Audio
+soundfile>=0.12.1
+numpy>=1.24.0
+
+# TTS — Qwen3-TTS 1.7B
+torch>=2.2.0
+torchaudio>=2.2.0
+transformers>=4.51.0
+huggingface_hub>=0.22.0
+accelerate>=0.29.0
+
+# Wav2Lip dependencies (also needs the Wav2Lip repo cloned into wav2lip/)
+# batch_face is used for face detection inside Wav2Lip
+batch_face>=1.3.5
+opencv-python>=4.9.0
+
+# Video/image processing
+ffmpeg-python>=0.2.0   # Python bindings (optional — we call ffmpeg as subprocess)
+
+# Utilities
+tqdm>=4.66.0

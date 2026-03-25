@@ -1,0 +1,67 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+*.egg
+*.egg-info/
+dist/
+build/
+eggs/
+.eggs/
+*.so
+.cache/
+
+# Virtual environment
+.venv/
+venv/
+env/
+ENV/
+
+# Environment variables
+.env
+.env.*
+*.env
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Temporary Office files
+~$*
+
+# Media files (large binaries)
+*.m4a
+*.wav
+*.mp3
+*.mp4
+*.mov
+*.avi
+*.mkv
+
+# PowerPoint / Office files
+*.pptx
+*.ppt
+*.xlsx
+*.docx
+
+# Logs
+*.log
+logs/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Output directories (generated content)
+output/
+outputs/
+temp/
+tmp/
+
+# Claude Code
+.claude/
